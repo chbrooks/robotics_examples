@@ -3,6 +3,7 @@ c2 = 'vader'
 c3 = "r2d2"
 c4 = 'c3po'
 c5 = "yoda"
+c6 = "chewy"
 
 
 star_wars_characters = ["luke", 'vader', "r2d2", 'c3po', "yoda"]
